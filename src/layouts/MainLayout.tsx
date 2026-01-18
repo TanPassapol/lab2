@@ -6,17 +6,18 @@ const MainLayout = () => {
   const { darkMode, toggleTheme } = useTheme();
 
   return (
-    <div className="min-h-screen bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
-      <nav className="flex justify-between items-center px-6 py-4 shadow-md">
+    <div className="min-h-screen text-gray-900 transition-colors duration-300 bg-gray-100 dark:bg-gray-900 dark:text-white">
+      <nav className="flex items-center justify-between px-6 py-4 shadow-md">
         <div className="flex gap-4">
-          <Link className="hover:text-blue-500 transition" to="/">Home</Link>
-          <Link className="hover:text-blue-500 transition" to="/projects">Projects</Link>
-          <Link className="hover:text-blue-500 transition" to="/contact">Contact</Link>
+          <Link className="transition hover:text-blue-500" to="/">Home</Link>
+          <Link className="transition hover:text-blue-500" to="/projects">Projects</Link>
+          <Link className="transition hover:text-blue-500" to="/contact">Contact</Link>
+          <Link className="transition hover:text-blue-500" to="/catalog">Catalog</Link>
         </div>
 
         <button
           onClick={toggleTheme}
-          className="px-4 py-2 rounded bg-blue-500 text-white hover:bg-blue-600 transition"
+          className="px-4 py-2 text-white transition bg-blue-500 rounded hover:bg-blue-600"
           >
             {darkMode ? "Light Mode" : "Dark Mode"}
         </button>
